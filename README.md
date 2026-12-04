@@ -1,40 +1,365 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Explore Ashiana Aaroham Phase 3 in Sector 80 Gurgaon, its family-focused residences, Learning Hub, floor plans, amenities and location through an independent project guide.">
-<meta name="theme-color" content="#641f30">
-<meta property="og:type" content="website">
-<meta property="og:title" content="Ashiana Aaroham | A guide to family living in Sector 80 Gurgaon">
-<meta property="og:description" content="An independent guide to Phase 3 homes, learning spaces, outdoor recreation and everyday connectivity.">
-<title>Ashiana Aaroham Phase 3 | Sector 80 Gurgaon Project Guide</title>
-<style>
-:root{--ink:#25201e;--muted:#655b56;--wine:#641f30;--dark:#39131e;--gold:#d6ad73;--paper:#fbf7f0;--line:#e4d8ca;--white:#fffdf9;--serif:Georgia,'Times New Roman',serif;--sans:system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:100px}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.75 var(--sans)}a{color:inherit}a:focus-visible,summary:focus-visible,button:focus-visible{outline:3px solid #bd7f34;outline-offset:5px}a,button{ -webkit-tap-highlight-color:transparent}.wrap{width:min(1180px,calc(100% - 64px));margin-inline:auto}.skip{position:absolute;left:12px;top:-100px;background:white;color:var(--ink);padding:12px;z-index:10}.skip:focus{top:8px}header{position:sticky;top:0;z-index:5;background:rgba(251,247,240,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(16px)}.nav{min-height:78px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:12px;text-decoration:none}.monogram{width:43px;height:43px;border:1px solid var(--wine);display:grid;place-items:center;color:var(--wine);font:30px/1 var(--serif)}.brand strong{display:block;font:600 20px/1.2 var(--serif);letter-spacing:.01em}.brand small{display:block;font-size:9px;letter-spacing:.17em;text-transform:uppercase;color:var(--muted)}nav{display:flex;align-items:center;gap:24px;font-size:13px}nav a{text-decoration:none}nav a:hover{color:var(--wine);text-decoration:underline}.button{display:inline-flex;align-items:center;justify-content:center;gap:12px;padding:13px 22px;background:var(--wine);color:white;text-decoration:none;border:1px solid transparent;font-size:13px;font-weight:650;transition:background .2s,transform .2s}.button:hover{background:var(--dark);transform:translateY(-2px)}.button.light{background:var(--gold);color:var(--dark)}.button.light:hover{background:#ebc998}.button.outline{background:transparent;color:var(--white);border-color:#b78d80}.button.outline:hover{background:#ffffff12}.hero{background:var(--dark);color:var(--white);overflow:hidden;position:relative}.hero-grid{display:grid;grid-template-columns:1.02fr .98fr;align-items:center;min-height:620px;gap:28px;position:relative}.hero-copy{padding:75px 0 85px;z-index:1}.eyebrow{font-size:11px;text-transform:uppercase;font-weight:750;letter-spacing:.19em;color:var(--wine);display:flex;gap:12px;align-items:center;margin:0 0 18px}.eyebrow:before{content:'';width:24px;height:1px;background:currentColor}.hero .eyebrow,.cta .eyebrow{color:var(--gold)}h1,h2,h3,p{margin-top:0}h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.1}h1{font-size:clamp(49px,6vw,84px);letter-spacing:-.055em;margin-bottom:12px}h1 em{font-weight:400;color:#e9be8c}h2{font-size:clamp(35px,4.3vw,54px);letter-spacing:-.035em;margin-bottom:20px}h3{font-size:26px;margin-bottom:12px}.location{font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:#ebd4bc;margin-bottom:25px}.hero-copy>p:not(.eyebrow):not(.location){max-width:520px;color:#eadbd7;font-size:17px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.hero-art{position:relative;min-width:0;align-self:stretch;display:flex;align-items:center;justify-content:center}.hero-art svg{width:100%;height:auto;max-height:590px}.hero-art .arch-glow{animation:glow 7s ease-in-out infinite alternate;transform-origin:center}.hero-art .lineflow{stroke-dasharray:9 15;animation:flow 15s linear infinite}.hero-art .float{animation:float 6s ease-in-out infinite}.art-note{position:absolute;bottom:26px;right:0;font-size:10px;color:#d3b7b1;letter-spacing:.09em;text-transform:uppercase}.hero-copy{animation:appear .8s ease-out both}@keyframes appear{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}@keyframes glow{to{opacity:.45}}@keyframes flow{to{stroke-dashoffset:-240}}@keyframes float{50%{transform:translateY(-9px)}}.stats{background:var(--white);border-bottom:1px solid var(--line)}.stat-grid{display:grid;grid-template-columns:repeat(4,1fr)}.stat{padding:29px 22px;border-left:1px solid var(--line)}.stat:first-child{border-left:0;padding-left:0}.stat strong{display:block;font:42px/1.15 var(--serif);color:var(--wine);letter-spacing:-.04em}.stat span{font-size:12px;color:var(--muted)}section.block{padding:88px 0}.split{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:start}.lede{font-size:18px;color:var(--muted)}.feature-list{border-top:1px solid var(--line)}.feature{display:grid;grid-template-columns:45px 1fr;gap:16px;border-bottom:1px solid var(--line);padding:22px 0}.feature .num{color:var(--wine);font:24px var(--serif)}.feature h3{font-size:23px;margin:0 0 5px}.feature p{font-size:14px;color:var(--muted);margin:0}.textlink{color:var(--wine);font-size:14px;font-weight:700;text-underline-offset:5px}.tinted{background:#f2e9df;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.section-head{max-width:710px;margin-bottom:35px}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.tile{background:var(--white);border:1px solid var(--line);padding:28px;position:relative;transition:transform .25s,box-shadow .25s}.tile:hover{transform:translateY(-4px);box-shadow:0 12px 35px #39131e0d}.tile svg{width:40px;height:40px;stroke:var(--wine);fill:none;stroke-width:1.25;margin-bottom:24px}.tile p{font-size:14px;color:var(--muted);margin-bottom:0}.tile h3{font-size:24px}.tile-index{position:absolute;top:22px;right:24px;font-size:11px;color:#8c7565;letter-spacing:.13em}.home-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.home{border:1px solid var(--line);background:var(--white);padding:25px 20px;display:flex;flex-direction:column;min-height:225px}.home span{color:var(--wine);font-size:11px;letter-spacing:.12em;text-transform:uppercase}.home h3{font-size:32px;margin:14px 0 5px}.home strong{font-size:15px}.home p{font-size:13px;color:var(--muted);margin:12px 0 0}.note{font-size:12px;color:var(--muted);margin:18px 0 0}.info-panel{background:var(--white);border:1px solid var(--line);padding:30px}.info-panel dl{margin:0}.info-panel div{padding:12px 0;border-bottom:1px solid var(--line)}.info-panel div:last-child{border:0}.info-panel dt{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}.info-panel dd{margin:3px 0 0;font-weight:600;overflow-wrap:anywhere}.faq{max-width:850px;margin:0 auto}.faq details{border-bottom:1px solid var(--line);padding:20px 0}.faq summary{list-style:none;cursor:pointer;font-weight:650;display:flex;gap:20px;justify-content:space-between;align-items:center}.faq summary::-webkit-details-marker{display:none}.faq summary:after{content:'+';font-size:24px;font-weight:400;color:var(--wine)}.faq details[open] summary:after{content:'−'}.faq details p{margin:14px 30px 0 0;color:var(--muted)}.cta{background:var(--wine);color:white;padding:68px 0}.cta .wrap{display:flex;justify-content:space-between;gap:40px;align-items:center}.cta p{max-width:640px;color:#f2dbd7;margin-bottom:0}.cta h2{margin-bottom:12px}footer{padding:35px 0;font-size:12px;color:var(--muted)}footer .wrap{display:flex;justify-content:space-between;align-items:flex-start;gap:30px}footer p{max-width:780px;margin:0}footer a{white-space:nowrap}.reveal.ready{opacity:0;transform:translateY(14px);transition:opacity .55s ease,transform .55s ease}.reveal.ready.visible{opacity:1;transform:none}@media(max-width:950px){nav{gap:14px}nav a:not(.button){display:none}.hero-grid{min-height:520px;gap:12px}.split{gap:35px}.home-grid{grid-template-columns:repeat(2,1fr)}.cards{grid-template-columns:repeat(2,1fr)}}@media(max-width:650px){.wrap{width:calc(100% - 36px)}.nav{min-height:68px;gap:10px}.brand strong{font-size:18px}.brand small{font-size:8px}.monogram{width:36px;height:36px;font-size:24px}nav .button{padding:10px 12px;font-size:11px}.hero-grid,.split{grid-template-columns:1fr}.hero-copy{padding:52px 0 0}.hero-art{min-height:285px;padding-bottom:22px}.hero-art svg{max-height:360px}.art-note{bottom:10px}.stat-grid{grid-template-columns:1fr 1fr}.stat{padding:18px 12px}.stat:nth-child(3){border-left:0;padding-left:0}.stat:nth-child(-n+2){border-bottom:1px solid var(--line)}.stat strong{font-size:34px}section.block{padding:54px 0}.cards{grid-template-columns:1fr}.tile{padding:22px}.home{padding:17px;min-height:210px}.home h3{font-size:27px}.home strong{font-size:13px}.home-grid{gap:9px}.cta .wrap,footer .wrap{display:block}.cta .button{margin-top:24px}footer a{display:inline-block;margin-top:14px}}@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal.ready{opacity:1;transform:none}}
-</style>
-</head>
-<body>
-<a class="skip" href="#main">Skip to content</a>
-<header><div class="wrap nav"><a class="brand" href="#main"><span class="monogram" aria-hidden="true">A</span><span><strong>Aaroham</strong><small>Independent project guide</small></span></a><nav aria-label="Main navigation"><a href="#about">About</a><a href="#lifestyle">Lifestyle</a><a href="#homes">Residences</a><a href="#location">Location</a><a class="button" href="https://aarohamashiana.com/">Visit website ↗</a></nav></div></header>
-<main id="main">
-<section class="hero"><div class="wrap hero-grid"><div class="hero-copy"><p class="eyebrow">The family living edition · Phase 3</p><h1>Ashiana<br><em>Aaroham.</em></h1><p class="location">Sector 80 · Gurgaon</p><p>What makes a home work for a growing family? Explore a residential community where learning, play and everyday living are part of the same neighbourhood.</p><div class="actions"><a class="button light" href="https://aarohamashiana.com/">Explore the project ↗</a><a class="button outline" href="#about">Read the guide ↓</a></div></div>
-<div class="hero-art"><svg viewBox="0 0 560 560" role="img" aria-labelledby="art-title"><title id="art-title">Abstract architectural line illustration, not an actual elevation of Ashiana Aaroham</title><defs><radialGradient id="halo"><stop stop-color="#d8a36c" stop-opacity=".27"/><stop offset="1" stop-color="#d8a36c" stop-opacity="0"/></radialGradient><linearGradient id="tower" x2="1" y2="1"><stop stop-color="#a25859" stop-opacity=".65"/><stop offset="1" stop-color="#4b1d2a"/></linearGradient><pattern id="windows" width="26" height="28" patternUnits="userSpaceOnUse"><path d="M3 3h17v18H3z" fill="none" stroke="#d9b68a" stroke-opacity=".5" stroke-width=".8"/><path d="M11 3v18" stroke="#d9b68a" stroke-opacity=".3"/></pattern></defs><circle class="arch-glow" cx="280" cy="264" r="260" fill="url(#halo)"/><circle cx="280" cy="270" r="222" fill="none" stroke="#d6ad73" stroke-opacity=".35"/><circle class="lineflow" cx="280" cy="270" r="238" fill="none" stroke="#d6ad73" stroke-opacity=".45"/><path d="M55 458H512M75 474H480M100 490H450" stroke="#d6ad73" stroke-opacity=".4" fill="none"/><g stroke="#e5bf8f" stroke-width="1.2"><path d="M90 430V237l72-32v225Z" fill="url(#tower)"/><path d="M90 237l72-32v225H90z" fill="url(#windows)"/><path d="M162 205l40 17v208h-40z" fill="#63313b"/><path d="M202 430V139l92-44v335z" fill="url(#tower)"/><path d="M202 139l92-44v335h-92z" fill="url(#windows)"/><path d="M294 95l46 24v311h-46z" fill="#63313b"/><path d="M340 430V187l77-36v279z" fill="url(#tower)"/><path d="M340 187l77-36v279h-77z" fill="url(#windows)"/><path d="M417 151l45 24v255h-45z" fill="#63313b"/><path d="M162 226l40 17M162 254l40 17M162 282l40 17M162 310l40 17M162 338l40 17M294 122l46 24M294 150l46 24M294 178l46 24M294 206l46 24M294 234l46 24M294 262l46 24M294 290l46 24M294 318l46 24M417 178l45 24M417 206l45 24M417 234l45 24M417 262l45 24M417 290l45 24M417 318l45 24" opacity=".5" fill="none"/><path d="M60 430h435v17H60z" fill="#5b2834"/><path d="M130 430v-27l40-20h203l42 20v27" fill="#8f5355"/><path d="M170 383v47m203-47v47M130 403h285" fill="none"/></g><g class="float" fill="none" stroke="#efd1a4" stroke-width="1.1" opacity=".85"><path d="M69 110h45m-22-22v45M456 80h32m-16-16v32M477 347h24m-12-12v24"/><circle cx="92" cy="110" r="7"/><circle cx="472" cy="80" r="4"/></g><g fill="#d6ad73" font-family="Georgia,serif" font-size="11" letter-spacing="4"><text x="280" y="530" text-anchor="middle">DESIGNED AROUND FAMILY LIFE</text></g></svg><span class="art-note">Concept illustration · not project imagery</span></div></div></section>
-<div class="stats"><div class="wrap stat-grid"><div class="stat"><strong>10.8</strong><span>Acres · overall development</span></div><div class="stat"><strong>542</strong><span>Planned residences</span></div><div class="stat"><strong>6</strong><span>Residential towers</span></div><div class="stat"><strong>178</strong><span>Homes in Phase 3</span></div></div></div>
-<section class="block" id="about"><div class="wrap split reveal"><div><p class="eyebrow">01 / About the development</p><h2>More than the space inside your home.</h2><p class="lede">Ashiana Aaroham is a residential development by Ashiana Housing in Sector 80, Gurgaon. Its distinctive focus is the daily experience of children and their families.</p><p>When choosing a home, consider where children can spend time after school, how easily family members can reach shared amenities and whether the outdoor environment suits your routine. Aaroham brings these questions into the housing design itself.</p><a class="textlink" href="https://aarohamashiana.com/">Read the full project information ↗</a></div><div class="feature-list"><div class="feature"><span class="num">01</span><div><h3>Phase 3 homes</h3><p>Two additional towers, numbered 5 and 6, on a 2.56-acre phase parcel.</p></div></div><div class="feature"><span class="num">02</span><div><h3>Child-focused planning</h3><p>Learning and recreation spaces are designed as part of the residential environment.</p></div></div><div class="feature"><span class="num">03</span><div><h3>Pedestrian-friendly podium</h3><p>Designated activity areas are separated from regular vehicular movement.</p></div></div></div></div></section>
-<section class="block tinted" id="lifestyle"><div class="wrap reveal"><div class="section-head"><p class="eyebrow">02 / Lifestyle & amenities</p><h2>Room to discover, move and unwind.</h2><p class="lede">Shared facilities can make a meaningful difference when they fit naturally into everyday life.</p></div><div class="cards">
-<article class="tile"><span class="tile-index">01</span><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 10C14 5 7 6 3 8v25c5-3 12-3 17 1 5-4 12-4 17-1V8c-4-2-11-3-17 2v24"/><path d="M8 14h7M8 20h7M25 14h7M25 20h7"/></svg><h3>Learning Hub</h3><p>Explore reading, creative workshops and the Live &amp; Learn programme as part of life beyond the school day.</p></article>
-<article class="tile"><span class="tile-index">02</span><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16"/><path d="M4 20h32M20 4c-11 8-11 24 0 32M20 4c11 8 11 24 0 32"/></svg><h3>Sport &amp; movement</h3><p>From football and skating to racquet sports, planned facilities give families a variety of ways to stay active.</p></article>
-<article class="tile"><span class="tile-index">03</span><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 35V13M20 22C5 23 4 10 5 6c12 0 16 6 15 16ZM20 16C20 5 31 3 35 4c1 11-6 16-15 16ZM8 35h24"/></svg><h3>Garden spaces</h3><p>Landscaped paths, shaded seating, kitchen gardens and Miyawaki planting create opportunities to spend time outdoors.</p></article>
-<article class="tile"><span class="tile-index">04</span><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M3 25q5-5 11 0t12 0 11 0M3 32q5-5 11 0t12 0 11 0M13 21V9a4 4 0 0 1 8 0v3M26 21V9a4 4 0 0 1 8 0v3M13 15h13"/></svg><h3>Clubhouse &amp; pool</h3><p>Indoor recreation, swimming, fitness and informal meeting spaces offer ways to enjoy time close to home.</p></article>
-<article class="tile"><span class="tile-index">05</span><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="8" r="4"/><path d="M8 17l12 4 12-4M20 12v12M20 24l-10 9h20zM4 35h32"/></svg><h3>Wellness routines</h3><p>Yoga areas and exercise facilities can support simple, consistent habits without an extra trip outside the community.</p></article>
-<article class="tile"><span class="tile-index">06</span><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="10" r="5"/><circle cx="7" cy="17" r="3"/><circle cx="33" cy="17" r="3"/><path d="M10 34v-5a10 10 0 0 1 20 0v5M3 31v-4a4 4 0 0 1 8 0M29 27a4 4 0 0 1 8 0v4"/></svg><h3>Community living</h3><p>An amphitheatre, café and shared gathering areas provide settings for meeting neighbours and spending time together.</p></article>
-</div></div></section>
-<section class="block" id="homes"><div class="wrap reveal"><div class="section-head"><p class="eyebrow">03 / Phase 3 floor plans</p><h2>Choose space for the way you live.</h2><p class="lede">Compare the configurations by carpet area, household needs and layout rather than bedroom count alone.</p></div><div class="home-grid"><article class="home"><span>Family layout</span><h3>3 BHK</h3><strong>1,057–1,259 sq. ft.</strong><p>Consider storage, children's bedrooms and the shared living area.</p></article><article class="home"><span>Flexible layout</span><h3>4 BHK</h3><strong>1,521–1,919 sq. ft.</strong><p>Additional room for guests, work or multigenerational needs.</p></article><article class="home"><span>Larger residence</span><h3>5 BHK</h3><strong>2,366 sq. ft.</strong><p>Review privacy, room relationships and everyday circulation.</p></article><article class="home"><span>Two-level option</span><h3>Duplex</h3><strong>Up to 2,613 sq. ft.</strong><p>Consider the stairs, accessibility and separation of living spaces.</p></article></div><p class="note">Listed carpet areas are indicative. Confirm availability, approved plans and unit-specific specifications before booking.</p><p style="margin:24px 0 0"><a class="textlink" href="https://aarohamashiana.com/">View apartment and floor plan details ↗</a></p></div></section>
-<section class="block tinted" id="location"><div class="wrap split reveal"><div><p class="eyebrow">04 / Location & due diligence</p><h2>Connected to the New Gurgaon corridor.</h2><p>Sector 80 provides access towards NH-48, Dwarka Expressway, Southern Peripheral Road and KMP Expressway. The surrounding area includes employment destinations near IMT Manesar, schools such as DPS Manesar and recreation at Karma Lakelands.</p><p>Visit during your usual commuting hours to evaluate actual travel conditions. Ask for a dated cost sheet, approved drawings and the applicable construction-linked payment schedule.</p><a class="textlink" href="https://aarohamashiana.com/">Explore location and project details ↗</a></div><aside class="info-panel"><p class="eyebrow">Project information</p><dl><div><dt>Developer</dt><dd>Ashiana Housing</dd></div><div><dt>Location</dt><dd>Sector 80, Gurgaon, Haryana</dd></div><div><dt>Phase 3 RERA number · as listed</dt><dd>GGM/1083/815/2026/55</dd></div><div><dt>Declared completion · as listed</dt><dd>31 January 2032</dd></div><div><dt>Price and availability</dt><dd>Request a current cost sheet</dd></div></dl><p class="note">Registration and completion information are reported by the linked project-information website; verify against Haryana RERA records.</p></aside></div></section>
-<section class="block" id="faq"><div class="wrap faq reveal"><p class="eyebrow">05 / Common questions</p><h2>Before you plan a visit.</h2><details><summary>What is Ashiana Aaroham?</summary><p>A family-oriented residential project by Ashiana Housing in Sector 80, Gurgaon, with learning, sports and landscaped recreation spaces.</p></details><details><summary>Which residences are listed for Phase 3?</summary><p>The detailed project information lists 3, 4 and 5 BHK apartments and duplex options. Confirm current inventory before selecting a unit.</p></details><details><summary>How is the development designed for children?</summary><p>The project includes a Learning Hub, organised activity spaces, sports facilities and a podium designed to separate designated play areas from routine vehicle movement.</p></details><details><summary>What is the current starting price?</summary><p>The linked website displays different starting-price figures in different sections. A current, dated cost sheet is the appropriate source for the latest unit-specific price and charges.</p></details><details><summary>Where can I find more project information?</summary><p>Visit <a class="textlink" href="https://aarohamashiana.com/">aarohamashiana.com</a> for the project overview, amenities, location, floor plans and enquiry options.</p></details></div></section>
-<section class="cta"><div class="wrap"><div><p class="eyebrow">Continue exploring</p><h2>Take a closer look at Aaroham.</h2><p>Review the project information and make a shortlist based on your family's requirements.</p></div><a class="button light" href="https://aarohamashiana.com/">Visit aarohamashiana.com ↗</a></div></section>
-</main><footer><div class="wrap"><p>Independent informational showcase, not an official developer website. Project facts sourced from <a href="https://aarohamashiana.com/">aarohamashiana.com</a>; specifications, dates and availability are subject to verification. The architectural illustration is conceptual and does not represent the actual project.</p><a href="#main">Back to top ↑</a></div></footer>
-<script>
-(()=>{if(!('IntersectionObserver'in window)||window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;const observer=new IntersectionObserver((entries)=>{for(const entry of entries){if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target)}}},{threshold:0.06});for(const element of document.querySelectorAll('.reveal')){if(element.getBoundingClientRect().top>window.innerHeight){element.classList.add('ready');observer.observe(element)}}})();
-</script>
-</body></html>
+
+<!-- ================= HEADER BANNER ================= -->
+
+<div align="center">
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:310B19,50:800020,100:B8860B&height=240&section=header&text=Ashiana%20Aaroham&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Sector%2080%20Gurgaon%20%7C%20Kid-Centric%20Residences&descAlignY=60&descSize=18" alt="Ashiana Aaroham Sector 80 Gurgaon"/>
+
+<!-- ================= ANIMATED TYPING TEXT ================= -->
+
+<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=24&duration=3500&pause=1000&color=B8860B&center=true&vCenter=true&width=700&lines=Discover+Ashiana+Aaroham;Thoughtfully+Designed+Family+Homes;Explore+Phase+3+in+Sector+80+Gurgaon;A+Community+Built+Around+Childhood" alt="Explore Ashiana Aaroham Phase 3"/>
+
+<br/>
+
+<a href="https://aarohamashiana.com/">
+<img src="https://img.shields.io/badge/EXPLORE_WEBSITE-800020?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit Ashiana Aaroham website"/>
+</a>
+
+<a href="https://aarohamashiana.com/">
+<img src="https://img.shields.io/badge/PROJECT_DETAILS-B8860B?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Explore project details"/>
+</a>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/LOCATION-Sector_80_Gurgaon-800020?style=flat-square" alt="Sector 80 Gurgaon"/>
+<img src="https://img.shields.io/badge/PROJECT-Ashiana_Aaroham-B8860B?style=flat-square" alt="Ashiana Aaroham"/>
+<img src="https://img.shields.io/badge/LIFESTYLE-Kid_Centric_Homes-386641?style=flat-square" alt="Kid-centric homes"/>
+
+</div>
+
+---
+
+<!-- ================= NAVIGATION ================= -->
+
+<div align="center">
+
+[Overview](#about-ashiana-aaroham) •
+[Project Details](#project-at-a-glance) •
+[Phase 3](#ashiana-aaroham-phase-3) •
+[Amenities](#lifestyle-and-amenities) •
+[Location](#location-and-connectivity) •
+[FAQs](#frequently-asked-questions)
+
+</div>
+
+---
+
+## About Ashiana Aaroham
+
+**Ashiana Aaroham Sector 80 Gurgaon** is a residential development that brings family living, childhood development and community experiences together within a planned residential environment.
+
+Unlike conventional apartment developments that primarily focus on interiors and recreational facilities, Ashiana Aaroham places additional emphasis on how children learn, play, interact and grow within their residential community.
+
+Located in the developing residential corridor of New Gurgaon, the project combines spacious homes, landscaped surroundings, dedicated learning spaces and sports facilities with connectivity to established employment and commercial destinations.
+
+This independent project guide helps prospective homebuyers understand the development, apartment options, location advantages and lifestyle features before making a property decision.
+
+**Explore detailed project information:**
+
+🌐 [Ashiana Aaroham Sector 80 Gurgaon](https://aarohamashiana.com/)
+
+---
+
+## Project at a Glance
+
+<div align="center">
+
+<table>
+<tr>
+<td align="center" width="33%">
+<h2>10.8</h2>
+<b>Acres of Development</b>
+</td>
+<td align="center" width="33%">
+<h2>06</h2>
+<b>Residential Towers</b>
+</td>
+<td align="center" width="33%">
+<h2>542</h2>
+<b>Residential Homes</b>
+</td>
+</tr>
+<tr>
+<td align="center">
+<h2>3, 4 & 5 BHK</h2>
+<b>Home Configurations</b>
+</td>
+<td align="center">
+<h2>Sector 80</h2>
+<b>Gurgaon Location</b>
+</td>
+<td align="center">
+<h2>Kid-Centric</h2>
+<b>Residential Concept</b>
+</td>
+</tr>
+</table>
+
+</div>
+
+| Project Information | Details |
+| :--- | :--- |
+| Project Name | Ashiana Aaroham |
+| Developer | Ashiana Housing |
+| Location | Sector 80, Gurgaon |
+| Development Type | Residential Apartments |
+| Total Project Area | Approximately 10.8 Acres |
+| Residential Towers | 6 |
+| Residential Units | 542 |
+| Home Options | 3 BHK, 4 BHK, 5 BHK and Duplexes |
+| Residential Concept | Kid-Centric Living |
+| Project Information | [Visit Website](https://aarohamashiana.com/) |
+
+---
+
+## Ashiana Aaroham Phase 3
+
+Ashiana Aaroham Phase 3 expands the project's family-oriented residential concept with larger home configurations and spaces designed around changing household requirements.
+
+For buyers who need additional bedrooms, dedicated workspaces or more room for multigenerational living, the available apartment configurations provide different possibilities.
+
+The introduction of duplex residences further broadens the selection for families looking beyond conventional single-level apartment layouts.
+
+### Explore Apartment Configurations
+
+<table>
+<tr>
+<td width="50%">
+<h3>3 BHK Residences</h3>
+Designed for families seeking functional layouts, comfortable bedrooms and practical everyday living spaces.
+</td>
+<td width="50%">
+<h3>4 BHK Residences</h3>
+Larger residential layouts for households requiring additional privacy, flexibility and living space.
+</td>
+</tr>
+<tr>
+<td>
+<h3>5 BHK Residences</h3>
+Spacious home configurations suitable for larger families and multigenerational households.
+</td>
+<td>
+<h3>Duplex Residences</h3>
+Multi-level homes offering a different residential experience with greater separation between living spaces.
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+<a href="https://aarohamashiana.com/">
+<img src="https://img.shields.io/badge/EXPLORE_FLOOR_PLANS-800020?style=for-the-badge&logo=homeassistant&logoColor=white" alt="Explore Ashiana Aaroham floor plans"/>
+</a>
+
+</div>
+
+---
+
+## What Makes Kid-Centric Homes Different?
+
+A residential community influences more than where a family lives. It also shapes children's routines, social interactions and opportunities for physical activity.
+
+Ashiana Aaroham follows a kid-centric approach by bringing dedicated learning, recreational and sporting environments closer to home.
+
+| Conventional Residential Living | Kid-Centric Residential Living |
+| :--- | :--- |
+| General recreational facilities | Child-focused activity spaces |
+| Conventional play areas | Dedicated learning and play environments |
+| Standard community amenities | Family-oriented community experiences |
+| Outdoor recreation | Multiple sporting opportunities |
+| Traditional residential planning | Greater emphasis on childhood development |
+
+The objective is to create an environment where children have opportunities to explore their interests while families benefit from shared community spaces.
+
+---
+
+## Lifestyle and Amenities
+
+<table>
+<tr>
+<td align="center" width="33%">
+<h2>📚</h2>
+<b>Learning Hub</b>
+<p>Dedicated spaces for learning and creative activities.</p>
+</td>
+<td align="center" width="33%">
+<h2>🏊</h2>
+<b>Swimming Pool</b>
+<p>Recreation and fitness for residents.</p>
+</td>
+<td align="center" width="33%">
+<h2>🏀</h2>
+<b>Sports Facilities</b>
+<p>Opportunities for outdoor physical activities.</p>
+</td>
+</tr>
+<tr>
+<td align="center">
+<h2>🌳</h2>
+<b>Landscaped Gardens</b>
+<p>Green surroundings and community spaces.</p>
+</td>
+<td align="center">
+<h2>🏋️</h2>
+<b>Fitness Facilities</b>
+<p>Spaces supporting an active lifestyle.</p>
+</td>
+<td align="center">
+<h2>🏡</h2>
+<b>Clubhouse</b>
+<p>Recreation, relaxation and social interaction.</p>
+</td>
+</tr>
+<tr>
+<td align="center">
+<h2>🎾</h2>
+<b>Tennis & Pickleball</b>
+</td>
+<td align="center">
+<h2>⚽</h2>
+<b>Football & Cricket</b>
+</td>
+<td align="center">
+<h2>🧘</h2>
+<b>Yoga & Wellness</b>
+</td>
+</tr>
+</table>
+
+### A Community Designed Around Everyday Life
+
+The residential experience extends beyond apartment interiors. Landscaped pathways, recreational spaces, sporting facilities and community areas give residents opportunities to spend time outdoors and interact with their neighbours.
+
+For families with children, having access to different activities within the residential community can make everyday routines more convenient.
+
+---
+
+## Location and Connectivity
+
+Sector 80 is part of New Gurgaon's expanding residential corridor, with road connectivity towards Gurgaon, Manesar and Delhi.
+
+Its location allows homebuyers to explore residential options away from some of the city's more established and congested neighbourhoods while retaining access to employment, education and healthcare destinations.
+
+| Connectivity | Location Advantage |
+| :--- | :--- |
+| NH-48 | Connectivity towards Delhi and Manesar |
+| Dwarka Expressway | Access towards Delhi and New Gurgaon |
+| Southern Peripheral Road | Connectivity with major Gurgaon corridors |
+| IMT Manesar | Access to industrial and employment hubs |
+| Educational Institutions | Schools in surrounding sectors |
+| Healthcare Facilities | Hospitals and medical services |
+| Retail Destinations | Shopping and entertainment options |
+
+Actual travel times depend on traffic conditions and the selected route.
+
+📍 [Explore Ashiana Aaroham Location Details](https://aarohamashiana.com/)
+
+---
+
+## Why Consider Ashiana Aaroham?
+
+- Family-oriented residential planning.
+- Dedicated learning and recreational spaces.
+- Multiple apartment configurations.
+- Landscaped community surroundings.
+- Sports and wellness facilities.
+- Connectivity with major Gurgaon corridors.
+- Residential spaces supporting changing family requirements.
+- Experience of Ashiana Housing in residential development.
+
+---
+
+## Homebuyer's Checklist
+
+Before purchasing an apartment at Ashiana Aaroham, prospective buyers should review:
+
+- [ ] Latest apartment availability
+- [ ] Carpet area and floor plan
+- [ ] Current price and detailed cost sheet
+- [ ] Payment schedule
+- [ ] Applicable RERA registration
+- [ ] Expected possession timeline
+- [ ] Maintenance and additional charges
+- [ ] Site location and surrounding infrastructure
+- [ ] Specifications and agreement terms
+
+Always verify commercial and regulatory information before making a booking decision.
+
+---
+
+## Frequently Asked Questions
+
+<details>
+<summary><b>Where is Ashiana Aaroham located?</b></summary>
+<br/>
+Ashiana Aaroham is located in Sector 80, Gurgaon, within the New Gurgaon residential corridor.
+</details>
+
+<details>
+<summary><b>What is Ashiana Aaroham Phase 3?</b></summary>
+<br/>
+Phase 3 is a residential phase of Ashiana Aaroham featuring multiple apartment configurations and family-oriented lifestyle facilities.
+</details>
+
+<details>
+<summary><b>What apartment configurations are available?</b></summary>
+<br/>
+The project features 3 BHK, 4 BHK, 5 BHK and duplex residential options. Current availability should be confirmed before booking.
+</details>
+
+<details>
+<summary><b>What are kid-centric homes?</b></summary>
+<br/>
+Kid-centric homes incorporate residential amenities, learning environments and activity spaces designed with children's everyday development and recreational requirements in mind.
+</details>
+
+<details>
+<summary><b>How can I check the latest project price?</b></summary>
+<br/>
+Visit <a href="https://aarohamashiana.com/">aarohamashiana.com</a> to explore project information and request the latest cost sheet.
+</details>
+
+<details>
+<summary><b>Where can I find floor plans and project details?</b></summary>
+<br/>
+Detailed project information, apartment layouts and other buyer resources can be explored at <a href="https://aarohamashiana.com/">Ashiana Aaroham Sector 80 Gurgaon</a>.
+</details>
+
+---
+
+<!-- ================= WEBSITE CTA ================= -->
+
+<div align="center">
+
+## Discover Your Next Home
+
+Explore apartment configurations, residential amenities,
+location details and project information.
+
+<a href="https://aarohamashiana.com/">
+<img src="https://img.shields.io/badge/VISIT_AARO HAMASHIANA.COM-800020?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit aarohamashiana.com"/>
+</a>
+
+### [aarohamashiana.com](https://aarohamashiana.com/)
+
+<br/>
+
+<img src="https://img.shields.io/badge/Real_Estate-Gurgaon-B8860B?style=flat-square"/>
+<img src="https://img.shields.io/badge/Residential-Sector_80-800020?style=flat-square"/>
+<img src="https://img.shields.io/badge/Family_Living-Kid_Centric-386641?style=flat-square"/>
+
+</div>
+
+---
+
+## Disclaimer
+
+This repository is an independent informational resource about Ashiana Aaroham and is not the official repository of Ashiana Housing. Project specifications, pricing, availability and possession schedules may change. Buyers should verify all information through the developer and relevant regulatory authorities.
+
+<!-- ================= ANIMATED FOOTER ================= -->
+
+<div align="center">
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:310B19,50:800020,100:B8860B&height=130&section=footer" alt="Ashiana Aaroham footer"/>
+
+</div>
